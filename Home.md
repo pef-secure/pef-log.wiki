@@ -86,5 +86,4 @@ logit info { "all systems work normally" }, info::input { {action => "start", re
 
 ## TODO
 
-* глобальная очередь ошибок работы PEF::Log
 * возможность конфигурировать потоки

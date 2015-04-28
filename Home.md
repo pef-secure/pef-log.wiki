@@ -153,7 +153,9 @@ logappender("string-appender-name")->set_out(\$string);
 * `rest` -- название поля, куда попадут все значения из сообщения, ключи которых отсутствуют в
 перечисленных `fields`.
 * `new-row-func` -- функция, выполняющая вставку в таблицу. Зависит от типа соединения к БД.
+
 Если это 
+
 1. `DBI`, то `dbi_new_row`; 
 2. `DBIx::Connector`, то `connector_new_row`; 
 3. `DBIx::Struct`, то  `struct_new_row`.
